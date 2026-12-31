@@ -7,10 +7,10 @@ Public release downloads for **Chronos Desktop** — a dedicated desktop launche
 
 ## Current Release
 
-- **Version:** `v0.1.0-beta.1` (Beta)
+- **Version:** `v0.1.0-beta.2` (Beta)
 - **Platforms:**
-  - macOS (Apple Silicon `arm64`) — `Chronos-0.1.0-beta.1-mac-arm64.dmg`
-  - Windows 10/11 (`x64`) — `Chronos-0.1.0-beta.1-win-x64.exe`
+  - macOS (Apple Silicon `arm64`) — `Chronos-0.1.0-beta.2-mac-arm64.dmg`
+  - Windows 10/11 (`x64`) — `Chronos-0.1.0-beta.2-win-x64.exe`
 
 Download the latest installer from the [Releases](../../releases) page.
 
@@ -22,7 +22,7 @@ Beta builds are not yet signed with paid Apple notarization or Windows EV code-s
 
 ### macOS (Apple Silicon)
 
-1. Open `Chronos-0.1.0-beta.1-mac-arm64.dmg` and drag **Chronos** into **Applications**.
+1. Open `Chronos-0.1.0-beta.2-mac-arm64.dmg` and drag **Chronos** into **Applications**.
 2. Launch **Chronos** once. If macOS displays *"Chronos Not Opened — Apple could not verify…"*, click **Done** (do not click Move to Bin).
 3. Open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to *"Chronos was blocked to protect your Mac"*.
 4. Confirm **Open Anyway** and authenticate with Touch ID or your password.
@@ -35,7 +35,7 @@ xattr -cr /Applications/Chronos.app
 
 ### Windows 10 / 11 (x64)
 
-1. Download `Chronos-0.1.0-beta.1-win-x64.exe`.
+1. Download `Chronos-0.1.0-beta.2-win-x64.exe`.
 2. If Microsoft Edge warns *"Make sure you trust Chronos… before you open it"*, click the **down arrow (⌄)** next to **Delete** → **Keep** → **Show more** → **Keep anyway**.
 3. Run the installer. If **Microsoft Defender SmartScreen** appears (*"Windows protected your PC"*), click **More info** → **Run anyway**.
 
